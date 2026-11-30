@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "template": {
+    "projectId": "QNX_20261022_01_HelloQNX",
+    "artifactName": "QNX_20261022_01_HelloQNX",
+    "buildType": "QnxRecMake",
+    "language": "c",
+    "archlist": "x86_64,aarch64le",
+    "artifactType": "Executable"
+  }
+}
